@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café Aroma: granos seleccionados, repostería casera y talleres de barismo.">
+  <title>Blog | Café Aroma</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+<a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido principal</a>
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-cafe sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Café Aroma</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir u ocultar el menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li><li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li><li class="nav-item"><a class="nav-link active" href="blog_cafe.html" aria-current="page">Blog</a></li><li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li></ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido" class="container py-4">
+
+<h1 class="text-cafe">Blog del café</h1>
+<section aria-labelledby="recientes">
+  <h2 id="recientes" class="h3 text-cafe mb-4">Artículos recientes</h2>
+  <div class="row g-4">
+    <div class="col-12 col-lg-6">
+      <article class="card h-100 shadow-sm" aria-labelledby="art1">
+        <img src="imagenes/cafeexpreso.png" class="card-img-top" alt="Café espresso cayendo en una taza blanca" width="720" height="1280">
+        <div class="card-body">
+          <h3 id="art1" class="h4 card-title">Cómo preparar un buen espresso</h3>
+          <h4 class="h6 text-cafe mt-3">Ingredientes</h4>
+          <p class="card-text">Café molido fino, agua filtrada y una máquina bien calibrada.</p>
+        </div>
+      </article>
+    </div>
+    <div class="col-12 col-lg-6">
+      <article class="card h-100 shadow-sm" aria-labelledby="art2">
+        <img src="imagenes/origen.jpg" class="card-img-top" alt="Infografía del fruto del café, sus capas y las etapas de colheita, processamento, beneficiamento y torra" width="1199" height="1413">
+        <div class="card-body">
+          <h3 id="art2" class="h4 card-title">El origen de los granos</h3>
+          <p class="card-text">Conoce cómo la altura y el clima influyen en el sabor del café.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="historia" class="mt-5">
+  <h2 id="historia" class="h3 text-cafe mb-3">La historia del café</h2>
+  <p>Descubre el fascinante viaje del café desde las tierras altas de Etiopía hasta tu taza. Un recorrido por siglos de cultura, aroma y tradición.</p>
+  <video class="w-100 rounded-3" controls aria-describedby="historia-desc">
+    <source src="videos/historiacafe.mp4" type="video/mp4">
+    Tu navegador no soporta la etiqueta de video.
+  </video>
+  <p id="historia-desc" class="form-text">Video sobre la historia del café desde Etiopía.</p>
+</section>
+</main>
+<footer class="bg-cafe text-white mt-5 py-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h2 class="h6 fw-bold">Café Aroma</h2>
+        <p class="small mb-0">Granos seleccionados, repostería casera y un espacio tranquilo para estudiar o conversar.</p>
+      </div>
+      <div class="col-md-4">
+        <h2 class="h6 fw-bold">Contacto</h2>
+        <p class="small mb-1">Av. Principal 123, Ciudad</p>
+        <p class="small mb-1">Correo: <a class="text-cafe-light" href="mailto:hola@cafearoma.example">hola@cafearoma.example</a></p>
+      </div>
+      <div class="col-md-4">
+        <h2 class="h6 fw-bold">Horario</h2>
+        <p class="small mb-1">Lunes a viernes: 7:00 a 20:00</p>
+        <p class="small mb-0">Sábados: 8:00 a 18:00</p>
+      </div>
+    </div>
+    <hr class="border-light opacity-50">
+    <p class="small text-center mb-0">&copy; 2026 Café Aroma. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
